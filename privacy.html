@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiny Owner — Privacy Policy</title>
+  <style>
+    :root { --bg: #F7F5F0; --card: #EFECE5; --ink: #1C1F1E; --muted: #67655E; --accent: #2C5D87; --hairline: #E5E0D6; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #090D13; --card: #131A24; --ink: #F4F6F9; --muted: #9AA4B2; --accent: #F4C476; --hairline: #1F2937; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    main { max-width: 700px; margin: 0 auto; padding: 48px 24px 80px; }
+    .brand { font-family: "New York", Georgia, serif; font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: var(--muted); text-transform: uppercase; }
+    h1 { font-family: "New York", Georgia, serif; font-size: 36px; margin: 12px 0 8px; }
+    h2 { font-family: "New York", Georgia, serif; font-size: 21px; margin: 32px 0 10px; }
+    p, li { color: var(--ink); font-size: 15px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card { background: var(--card); border: 1px solid var(--hairline); border-radius: 16px; padding: 18px 20px; margin: 20px 0; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--hairline); font-size: 13px; color: var(--muted); display: flex; gap: 18px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">Tiny Owner</div>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: December 30, 2026</div>
+
+    <div class="card">
+      <strong>Short version:</strong> Tiny Owner is a calm, parent-managed educational app for tracking a child's long-term portfolio. We never sell your data, never run ads, and never upload your brokerage screenshots or CSV files to any server.
+    </div>
+
+    <h2>1. What Data We Collect</h2>
+    <ul>
+      <li><strong>Account Sign-In:</strong> When a parent signs in with Apple or Google (powered by Firebase Authentication), we store only your account identifier to sync your family's portfolio across your devices.</li>
+      <li><strong>Portfolio Data You Enter:</strong> Child display name, age, stock tickers, share counts, cost basis, and contribution notes you choose to record are synced privately to your Firebase Cloud Firestore workspace so a paired read-only iPad can view them.</li>
+      <li><strong>On-Device Imports:</strong> Brokerage screenshots and CSV files are parsed <strong>100% on your device</strong> using Apple Vision and local parsing. Images and raw CSV files are never uploaded or stored on our servers.</li>
+    </ul>
+
+    <h2>2. Kid View &amp; Read-Only iPad Pairing</h2>
+    <p>Tiny Owner is designed for parents to set up and manage. Kid View and paired iPads are read-only and do not collect analytics, behavioral tracking, or advertising identifiers.</p>
+
+    <h2>3. No Ads, No Tracking, No Brokerage Credentials</h2>
+    <p>Tiny Owner does not include third-party advertising SDKs, does not track you across apps or websites, and never asks for your brokerage username or password. Public market prices are fetched anonymously by stock ticker only.</p>
+
+    <h2>4. Deleting Your Account &amp; Data</h2>
+    <p>You can permanently delete your account and all synced family portfolio data at any time directly inside the app: open <strong>Settings &rarr; Delete Account &amp; All Data</strong>.</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions about privacy? Email <a href="mailto:pattywu.design@gmail.com">pattywu.design@gmail.com</a>.</p>
+
+    <footer>
+      <a href="./index.html">Home</a>
+      <a href="./support.html">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
