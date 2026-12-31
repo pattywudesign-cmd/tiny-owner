@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="195 215 634 634" width="1024" height="1024">
+  <defs>
+    <linearGradient id="blueTop" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0%" stop-color="#7BBCEB"/><stop offset="100%" stop-color="#4A89C0"/></linearGradient>
+    <linearGradient id="blueWall" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3A71A6"/><stop offset="50%" stop-color="#5B98CC"/><stop offset="100%" stop-color="#2E5D8B"/></linearGradient>
+    <linearGradient id="goldMidTop" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0%" stop-color="#F5CA68"/><stop offset="100%" stop-color="#D89A2E"/></linearGradient>
+    <linearGradient id="goldMidWall" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C1811E"/><stop offset="50%" stop-color="#E4AA3E"/><stop offset="100%" stop-color="#A66B14"/></linearGradient>
+    <linearGradient id="goldTop" x1="0.12" y1="0" x2="0.88" y2="1"><stop offset="0%" stop-color="#FDE592"/><stop offset="55%" stop-color="#F2C054"/><stop offset="100%" stop-color="#DCA030"/></linearGradient>
+    <linearGradient id="goldWall" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#C98922"/><stop offset="50%" stop-color="#ECB444"/><stop offset="100%" stop-color="#AF7218"/></linearGradient>
+  </defs>
+  
+    <g>
+      <path d="M 252 622 L 252 702 A 224 84 0 0 0 700 702 L 700 622 Z"
+            fill="url(#blueWall)" stroke="#222C3A" stroke-width="8.0" stroke-linejoin="round"/>
+      <ellipse cx="476" cy="622" rx="224" ry="84"
+               fill="url(#blueTop)" stroke="#222C3A" stroke-width="8.0"/>
+      <ellipse cx="408.8" cy="603.5" rx="49.3" ry="13.4"
+               fill="#FFFFFF" opacity="0.32" transform="rotate(-10 408.8 603.5)"/>
+    </g>
+    <g>
+      <path d="M 326 488 L 326 566 A 224 84 0 0 0 774 566 L 774 488 Z"
+            fill="url(#goldMidWall)" stroke="#222C3A" stroke-width="8.0" stroke-linejoin="round"/>
+      <ellipse cx="550" cy="488" rx="224" ry="84"
+               fill="url(#goldMidTop)" stroke="#222C3A" stroke-width="8.0"/>
+      <ellipse cx="482.8" cy="469.5" rx="49.3" ry="13.4"
+               fill="#FFFFFF" opacity="0.32" transform="rotate(-10 482.8 469.5)"/>
+    </g>
+    <g>
+      <path d="M 266 354 L 266 432 A 224 84 0 0 0 714 432 L 714 354 Z"
+            fill="url(#goldWall)" stroke="#222C3A" stroke-width="8.0" stroke-linejoin="round"/>
+      <ellipse cx="490" cy="354" rx="224" ry="84"
+               fill="url(#goldTop)" stroke="#222C3A" stroke-width="8.0"/>
+      <ellipse cx="422.8" cy="335.5" rx="49.3" ry="13.4"
+               fill="#FFFFFF" opacity="0.32" transform="rotate(-10 422.8 335.5)"/>
+    </g>
+</svg>
