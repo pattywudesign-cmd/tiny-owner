@@ -3,33 +3,91 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tiny Owner</title>
-  <style>
-    :root { --bg: #F7F5F0; --ink: #1C1F1E; --muted: #67655E; --accent: #2C5D87; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #090D13; --ink: #F4F6F9; --muted: #9AA4B2; --accent: #F4C476; }
-    }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif; background: var(--bg); color: var(--ink); display: grid; place-items: center; min-height: 100vh; padding: 24px; text-align: center; }
-    h1 { font-family: "New York", Georgia, serif; font-size: 42px; margin: 0 0 12px; }
-    p { color: var(--muted); max-width: 440px; margin: 0 auto 28px; font-size: 16px; line-height: 1.6; }
-    .links { display: flex; gap: 20px; justify-content: center; }
-    a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
-    a:hover { text-decoration: underline; }
-  </style>
+  <title>Tiny Owner — Kids Investing & UTMA Tracker</title>
+  <meta name="description" content="Turn your child's UTMA account into a hands-on money lesson. Watch compounding grow from age 6 to 18 — no bank logins, no trading." />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
-  <link rel="shortcut icon" href="favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <style>
+    :root { --bg:#F7F5F0; --card:#EFEBE3; --ink:#1C1F1E; --muted:#67655E; --accent:#2C5D87; --gold:#B87A2B; --line:#E2DDD3; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0B0F15; --card:#151B24; --ink:#F4F6F9; --muted:#9AA4B2; --accent:#8DB8E0; --gold:#F4C476; --line:#232B37; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
+    .brand { display:flex; align-items:center; gap:10px; font-family:"New York",Georgia,serif; font-weight:700; font-size:20px; }
+    .brand img { width:28px; height:28px; border-radius:7px; }
+    nav a { color:var(--muted); text-decoration:none; font-size:14px; margin-left:18px; }
+    nav a:hover { color:var(--ink); }
+    .hero { text-align:center; padding:56px 0 32px; }
+    .pill { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--accent); border:1px solid var(--line); border-radius:999px; padding:6px 14px; margin-bottom:20px; }
+    h1 { font-family:"New York",Georgia,serif; font-size:clamp(38px,6vw,64px); line-height:1.08; margin:0 0 18px; letter-spacing:-.02em; }
+    .lead { color:var(--muted); font-size:18px; max-width:560px; margin:0 auto 30px; }
+    .cta { display:inline-block; background:var(--ink); color:var(--bg); text-decoration:none; font-weight:600; padding:14px 26px; border-radius:999px; }
+    .cta-note { display:block; color:var(--muted); font-size:13px; margin-top:12px; }
+    .shots { display:flex; gap:22px; justify-content:center; padding:40px 0 64px; flex-wrap:wrap; }
+    .shots img { width:250px; max-width:30vw; min-width:200px; border-radius:30px; border:8px solid #1C2430; box-shadow:0 24px 50px rgba(20,28,40,.18); }
+    .shots img:nth-child(2) { transform:translateY(-24px); }
+    section h2 { font-family:"New York",Georgia,serif; font-size:32px; text-align:center; margin:0 0 36px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; padding-bottom:72px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+    .card h3 { margin:0 0 8px; font-size:17px; }
+    .card p { margin:0; color:var(--muted); font-size:15px; }
+    .dot { display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--gold); margin-right:8px; vertical-align:middle; }
+    .trust { text-align:center; padding:56px 24px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+    .trust strong { font-family:"New York",Georgia,serif; font-size:26px; display:block; margin-bottom:10px; }
+    .trust p { color:var(--muted); max-width:600px; margin:0 auto; }
+    footer { padding:36px 0 48px; color:var(--muted); font-size:13px; text-align:center; }
+    footer a { color:var(--accent); text-decoration:none; margin:0 10px; font-weight:600; }
+    footer .disc { max-width:680px; margin:18px auto 0; font-size:12px; }
+    @media (max-width:640px) { .shots img:nth-child(1), .shots img:nth-child(3) { display:none; } .shots img { max-width:70vw; } .shots img:nth-child(2) { transform:none; } nav a:not(:last-child) { display:none; } }
+  </style>
 </head>
 <body>
-  <main>
-    <h1>Tiny Owner</h1>
-    <p>A calm way for families to watch a child's long-term investments grow over time.</p>
-    <div class="links">
-      <a href="./privacy.html">Privacy Policy</a>
-      <a href="./support.html">Support</a>
+  <div class="wrap">
+    <header>
+      <div class="brand"><img src="apple-touch-icon.png" alt="" />Tiny Owner</div>
+      <nav><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+    </header>
+
+    <section class="hero">
+      <span class="pill">FOR PARENTS &amp; KIDS · iPHONE &amp; iPAD</span>
+      <h1>Watch money grow,<br/>together.</h1>
+      <p class="lead">Tiny Owner turns your child's UTMA or custodial account into a calm, visual money lesson — from age 6 to 18.</p>
+      <a class="cta" href="#features">Coming soon on the App Store</a>
+      <span class="cta-note">Free · No bank logins · No trading</span>
+    </section>
+
+    <div class="shots">
+      <img src="img/kid.jpg" alt="Kid View showing portfolio as iPhones" loading="lazy" />
+      <img src="img/hero.jpg" alt="Home screen with coin stack and age slider" />
+      <img src="img/companyCard.jpg" alt="Company story card with 5-year trend" loading="lazy" />
     </div>
-  </main>
+
+    <section id="features">
+      <h2>Big ideas, made kid-sized.</h2>
+      <div class="grid">
+        <div class="card"><h3><span class="dot"></span>See compounding</h3><p>Blue coins for what you put in, gold coins for what grew. Slide from age 6 to 18 to see patience pay off.</p></div>
+        <div class="card"><h3><span class="dot"></span>Numbers kids get</h3><p>Portfolio value becomes LEGO sets, bikes, pizzas, or iPhones — so a balance finally means something.</p></div>
+        <div class="card"><h3><span class="dot"></span>Own 500 companies</h3><p>Search every company inside an S&amp;P 500 fund, with plain-language stories and 5-year trends.</p></div>
+        <div class="card"><h3><span class="dot"></span>Safe iPad pairing</h3><p>Pair a child's iPad with a 6-digit code for a read-only Kid View. No accidental edits.</p></div>
+        <div class="card"><h3><span class="dot"></span>Import in seconds</h3><p>Scan brokerage screenshots on-device or import a CSV. Images never leave your phone.</p></div>
+        <div class="card"><h3><span class="dot"></span>Try before signing in</h3><p>Explore a sample portfolio in Demo Mode, then sign in with Apple or Google to sync.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="trust">
+    <strong>No bank logins. No trading. Just learning.</strong>
+    <p>Tiny Owner is not a brokerage. It never asks for bank credentials, holds funds, or executes trades.</p>
+  </div>
+
+  <footer class="wrap">
+    <div><a href="privacy.html">Privacy Policy</a><a href="support.html">Support</a><a href="mailto:pattywu.design@gmail.com">Contact</a></div>
+    <p class="disc">Tiny Owner is an educational tracking tool and does not provide financial, investment, tax, or legal advice. Growth projections (6%, 8%, 10%) are hypothetical illustrations, not guarantees of future performance.</p>
+    <p>© 2026 Peiwen Wu</p>
+  </footer>
 </body>
 </html>
